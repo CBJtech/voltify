@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="10" fill="#070b12"/>
-  <g transform="skewX(-15)" fill="none" stroke-linecap="round" stroke-width="5">
-    <path d="M14 33V25" stroke="#12b8a6"/>
-    <path d="M23 33V18" stroke="#21bfd2"/>
-    <path d="M32 33V11" stroke="#35c9f4"/>
-  </g>
+  <rect width="48" height="48" rx="10" fill="#111315"/>
+  <path d="M7 10 19 24 7 38M41 10 29 24l12 14" fill="none" stroke="#F5F6F3" stroke-linecap="square" stroke-width="6"/>
+  <path d="M10 38 38 10" fill="none" stroke="#B6F23A" stroke-linecap="square" stroke-width="6"/>
 </svg>
